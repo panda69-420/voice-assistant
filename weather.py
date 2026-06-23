@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "2bfbcb095763f089684f98c51c64471f"
+API_KEY = "Original_api"
 
 def get_weather(city):
 
